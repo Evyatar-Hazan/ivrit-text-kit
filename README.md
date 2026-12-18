@@ -7,7 +7,7 @@ A small, dependency-free library and CLI that normalizes Hebrew text for search 
 ## Install
 
 ```sh
-npm install ivrit-text-kit
+npm install github:Evyatar-Hazan/ivrit-text-kit
 ```
 
 Or clone this repository and run it directly with Node.js 22 or newer. No build step and no dependencies.
@@ -29,7 +29,7 @@ Options:
 ## CLI
 
 ```sh
-printf '%s\n' 'שָׁלוֹם, עוֹלָם!' | npx ivrit-clean
+printf '%s\n' 'שָׁלוֹם, עוֹלָם!' | npx --package github:Evyatar-Hazan/ivrit-text-kit ivrit-clean
 # שלום, עולם!
 
 node bin/ivrit-clean.js --strip-bidi < copied.txt
